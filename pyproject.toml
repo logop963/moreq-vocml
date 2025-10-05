@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "moreq_vocml"
+version = "0.1.0"
+description = "VOC-OR binding project with receptor embedding and dataset tools"
+authors = ["Logan Snider <logop963@uw.edu>"]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"   # <-- add this line to pin Python
+# add your runtime dependencies here, e.g.
+# numpy = "^1.26"
+datasets = "^4.1.1"
+hf-xet = "^1.1.10"
+vocml-dataloader = {git = "https://github.com/logop963/dataset_manager.git", rev = "featurizers"}
+torch = "^2.8.0"
+h5py = "^3.14.0"
+
+[tool.poetry.dev-dependencies]
+# pytest = "^8.0"
+# black = "^24.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

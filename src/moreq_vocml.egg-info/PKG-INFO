@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: moreq_vocml
+Version: 0.1.0
+Summary: VOC-OR binding project with receptor embedding and dataset tools
+Author-email: Logan Snider <logop963@uw.edu>
